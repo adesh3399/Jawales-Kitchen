@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jawales's Kitchen</title>
+</head>
+<style>
+    body{
+        background-color: rgb(226, 201, 153);
+    }
+    header{
+        text-align: center;
+        background-color: rgb(204, 156, 68);
+        
+
+    }
+
+    nav{
+        text-align: center;
+        gap: 30px;
+        background-color: rgb(117, 88, 45);
+        justify-content: center;
+        display: flex;
+        gap: 30px;
+        border-radius: 15px;
+    
+    }
+    nav a{
+        text-decoration: none;
+        font-size: 18px;
+        padding: 10px;
+    }
+    .heading h2{
+        color: #000;
+        
+
+    }
+
+    .foodcontainer{
+        text-align: center;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        box-shadow:#e65100;
+    }
+    .foodcontainer img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+   }
+
+   .food-card  {
+    text-align: center;
+    background-color: #fff3e0;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    
+  }
+
+   .food-card h3 {
+    color: #e65100;
+    font-size: 22px;
+    margin: 10px 0;
+  }
+
+   .food-card p {
+    color: #444;
+    font-size: 16px;
+    margin: 8px 0;
+   }
+   .food-card button{
+    background-color: #e65100;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+   }
+   #about{
+    text-align: center;
+    padding: 50px;
+    background-color: #fff3e0;
+    border-radius: 20px;
+   }
+   #about h2{
+    color: #e65100;
+    padding: 20px;
+    font-size: 40px;
+   }
+   #about p{
+    font-size: 18px;
+    color: #444;
+    margin: 10px ;
+   }
+   #contact{
+    text-align: center;
+    background-color:#786861;
+    margin: 5px;
+    border-radius: 20px;
+    color: white;
+   }
+   #contact h2{
+    color: #ff9800;
+    font-size: 30px;
+    margin-bottom:20px;
+    
+   }
+   #contact p{
+    margin:10;
+    font-size: 17px;
+   }
+
+   
+  
+
+</style>
+<body >
+
+    
+
+    <nav >
+        <a href="#home" style="color: aliceblue; ">Home</a>
+        <a href="#menu" style="color: aliceblue">menu</a>
+        <a href="#about" style="color: aliceblue;">about</a>
+        <a href="#contact" style="color: aliceblue;">contact</a>
+    </nav>
+
+
+
+    <section id="about">
+    <h2>Jawale's Kitchen</h2>
+
+    <p>
+        Welcome to Jawale's Kitchen!
+        We serve fresh, delicious and quality food
+        prepared with love.
+    </p>
+
+    <p>
+        Our goal is to make every meal special
+        for our customers.
+    </p>
+   </section> 
+
+    <section id="menu">
+        <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; color: #e65100;background-color: #ddd;border-radius: 15px;">Our Menu</h2>
+
+
+    <div class="foodcontainer">
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNuLFDi37aQ309HXxBl3lonJuWuxOOP_dH3X78cl-Aww&s=10" alt="pizza" width="200px">
+            <h3>Pizza</h3>
+            <p>Price:₹250</p>
+            <p>Delicious cheese pizza</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAjx4-5u4klR8N29QDu7eT40lIea7sjbwOGp-tADeY7g&s=10" alt="burger" width="200px">
+            <h3>Burger</h3>
+            <p>Price: ₹99</p>
+            <p>Fresh and tasty burger</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVrWxFmSx6sVTISip7RcYlDMIX1yeaVtgOtcu_7pZPQ&s=10" alt="biryani" width="200px">
+            <h3>Paneer Biryani</h3>
+            <p>Price: ₹180</p>
+            <p>Spicy and delicious biryani</p>
+            <button>Order Now</button>
+        </div>
+    </div>
+
+
+            
+    <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; color: #e65100;background-color: #ddd;border-radius: 15px;">Chinese Menu</h2>
+
+    <div class="foodcontainer" >
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiCRXm-H4npH76M7Qz_MT2__mimyO9VnQm0OLDDcpKMw&s=10" alt="Veg Hakka Noodles" width="200px">
+            <h3>Veg Hakka Noodles</h3>
+            <p>Price: ₹260</p>
+            <p>Spicy and delicious</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRabpV0x1Q0EfRDu2Hb0a7QBUWHvZpewq9aVMxmtSs03A&s=10" alt="Schezwan Fried Rice" width="200px">
+            <h3>Schezwan Fried Rice</h3>
+            <p>Price: ₹320</p>
+            <p>Spicy and deliciousi</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjX01TiL5q1y2s6HqyZFKKJv8EVucRlTCraNSP03sdwQ&s=10" alt="Spring Roll" width="200px">
+            <h3>Spring Roll</h3>
+            <p>Price: ₹180</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv4dxKid8saB1stGVYEEECQ8VBcc1Cd0_mE8kLP5KJQA&s=10" alt="Paneer Chilli" width="200px">
+            <h3>Paneer Chilli</h3>
+            <p>Price: ₹230</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+
+    <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; color: #e65100;background-color: #ddd;border-radius: 15px;">Maharastrian menu</h2>
+
+    <div class="foodcontainer" >
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-vcsppTlHz3TKvtj63NwD51jpt1DyTtyuQ0jEL3zlAQ&s=10" alt="Veg Thali" width="200px">
+            <h3>Veg Thali</h3>
+            <p>Price: ₹450</p>
+            <p>Spicy and delicious</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT67MVme-wCgdfivyMig09taG4H5uokJhcXePA6jtG9Jw&s=10" alt="Misal Pav: " width="200px">
+            <h3>Misal Pav: </h3>
+            <p>Price: ₹120</p>
+            <p>Spicy and deliciousi</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQORxd8DMHt2sF_2GnJa2rQAcL2XjpfwOPZ7TQW6hVnfQ&s=10" alt="Pithla Bhakri" width="200px">
+            <h3>Pithla Bhakri:</h3>
+            <p>Price: ₹180</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWoxqoOflcQao9N2Xnp3APT-BKVvALexnsnfUdeXPY1g&s=10" alt="Puran Poli" width="200px">
+            <h3>Puran Poli</h3>
+            <p>Price: ₹160</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+    </div>
+
+    <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; color: #e65100;background-color: #ddd;border-radius: 15px;">Panjabi menu</h2>
+
+    <div class="foodcontainer" >
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnutX3KtqZDhcsHI-hrsVDrdF3wYCoWgwjb4I06DHyww&s=10" alt="Paneer Butter Masala" width="200px">
+            <h3>Paneer Butter Masala</h3>
+            <p>Price: ₹550</p>
+            <p>Spicy and delicious</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSQAymeoG3SRJdzVFRI9CiBPMMvW6R0GzgL916cmzRTg&s=10" alt="Dal Makhani " width="200px">
+            <h3>Dal Makhani </h3>
+            <p>Price: ₹420</p>
+            <p>Spicy and deliciousi</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJseCRpA3TOAgnaXVuYZHTeY85LkJEstfz9BvSegoFPg&s=10" alt="Rajma Masala" width="200px">
+            <h3>Rajma Masala</h3>
+            <p>Price: ₹390</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfL_rRHBn9jeMT1RxKL_SV_prXsPLxKqqn3WZjnJKXLw&s=10" alt="Baingan Bharta" width="200px">
+            <h3>Baingan Bhartai</h3>
+            <p>Price: ₹160</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+       </div> 
+
+        <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; color: #e65100;background-color: #ddd;border-radius: 15px;">South Indian Menu</h2>
+
+    <div class="foodcontainer" >
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbhAkhToFoeLIHsGikXD1DZ0xu23LjLIi_OlXNHd2RhQ&s=10" alt="idlivada" width="200px">
+            <h3>idli vada</h3>
+            <p>Price: ₹150</p>
+            <p>Spicy and delicious</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84LEFJMIlm3zdEWxa2-xzi7B4uYoK0pxl83SwQsbWog&s=10" alt="Dosas " width="200px">
+            <h3>Dosas </h3>
+            <p>Price: ₹160</p>
+            <p>Spicy and deliciousi</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQobI3f2kLAx15rORFyOMoHV34nHZxb9uwY7FAnMjnOTg&s=10" alt="Uttapams" width="200px">
+            <h3>Uttapams</h3>
+            <p>Price: ₹140</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ_Vo8nICtrtb_9h5GJcgzGCObZ_Q6dSO3bd0reI9PSg&s=10" alt="South Indian Thali " width="200px">
+            <h3>South Indian Thali </h3>
+            <p>Price: ₹360</p>
+            <p>Spicy and delicious </p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+      
+    </section>
+
+     <section id="contact">
+        <h2>Contact us</h2>
+        <p>Address : Pune Maharashtra</p>
+        <p>Phone:7972748480</p>
+        <p>Email:jawale'skitchen@gmail.com</p>
+        <p>opening hours</p>
+        <p>monday-sunday:10am to 10pm</p>
+
+
+     </section>
+
+    
+
+
+
+    
+    
+</body>
+</html>
